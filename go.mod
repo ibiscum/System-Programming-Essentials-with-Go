@@ -43,7 +43,7 @@ require (
 
 require (
 	github.com/fatih/structs v1.1.0 // indirect
-	github.com/gobwas/ws v1.5.0
+	github.com/gobwas/ws v1.6.1
 	github.com/godbus/dbus/v5 v5.2.4
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sirupsen/logrus v1.9.3 // indirect
